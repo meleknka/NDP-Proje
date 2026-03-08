@@ -1,0 +1,210 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\kuleler\\lazerkulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:kuleler\\lazerkulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\kuleler\\kule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:kuleler\\kule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\kuleler\\okkulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:kuleler\\okkulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\kuleler\\buyukulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:kuleler\\buyukulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\kuleler\\topkulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:kuleler\\topkulesi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\interfaces\\isaldirabilir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:interfaces\\isaldirabilir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|c:\\users\\melek pc\\desktop\\bsm2\\\u00F6devler\\b241200017ndp\\dusmanlar\\dusman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C4C07A78-DE1E-4F59-BC63-0436E5FCDB4A}|ndp-proje.csproj|solutionrelative:dusmanlar\\dusman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 248,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "dusman.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\dusmanlar\\dusman.cs",
+              "RelativeDocumentMoniker": "dusmanlar\\dusman.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\dusmanlar\\dusman.cs",
+              "RelativeToolTip": "dusmanlar\\dusman.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:08:55.115Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAHECAAAAAAAAAADwv4ACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:33:19.178Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lazerkulesi.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\lazerkulesi.cs",
+              "RelativeDocumentMoniker": "kuleler\\lazerkulesi.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\lazerkulesi.cs",
+              "RelativeToolTip": "kuleler\\lazerkulesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T00:43:14.801Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\Form1.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Form1.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:25:25.149Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAjwHwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T21:28:49.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "topkulesi.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\topkulesi.cs",
+              "RelativeDocumentMoniker": "kuleler\\topkulesi.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\topkulesi.cs",
+              "RelativeToolTip": "kuleler\\topkulesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:05:42.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "okkulesi.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\okkulesi.cs",
+              "RelativeDocumentMoniker": "kuleler\\okkulesi.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\okkulesi.cs",
+              "RelativeToolTip": "kuleler\\okkulesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:04:04.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Isaldirabilir.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\interfaces\\Isaldirabilir.cs",
+              "RelativeDocumentMoniker": "interfaces\\Isaldirabilir.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\interfaces\\Isaldirabilir.cs",
+              "RelativeToolTip": "interfaces\\Isaldirabilir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:01:40.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "buyukulesi.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\buyukulesi.cs",
+              "RelativeDocumentMoniker": "kuleler\\buyukulesi.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\buyukulesi.cs",
+              "RelativeToolTip": "kuleler\\buyukulesi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:06:09.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "kule.cs",
+              "DocumentMoniker": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\kule.cs",
+              "RelativeDocumentMoniker": "kuleler\\kule.cs",
+              "ToolTip": "C:\\Users\\MELEK PC\\Desktop\\BSM2\\\u00D6DEVLER\\b241200017ndp\\kuleler\\kule.cs",
+              "RelativeToolTip": "kuleler\\kule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:02:57.11Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 84,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
